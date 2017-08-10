@@ -1,3 +1,3 @@
 Welcome to the VocableTrainer-Android wiki!
 
-Feel free to add Content
+Please see the available sites on the right.
