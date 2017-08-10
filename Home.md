@@ -5,3 +5,6 @@ Please see the available sites on the right.
 * [Import/Export overview](Import-Export-Overview)
   *  [Import](Import)
   * [Export](Import)
+  
+  
+Please report bugs in an issue.
