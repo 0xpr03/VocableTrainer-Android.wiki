@@ -11,6 +11,10 @@ This special delimiter is defined as `TABLE\,//INFO,//START//` followed by `List
 TABLE\,//INFO,//START//
 Test Table,English,German
 Stuhl,Chair,Tip
-
+...
+TABLE\,//INFO,//START//
+Another Table, A, B
+A, A, Tip
+B, B, Tip
 ...
 ```
