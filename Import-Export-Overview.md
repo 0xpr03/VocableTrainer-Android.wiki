@@ -6,7 +6,7 @@ You can create and edit such files manually via any spreadsheet program (for exa
 A special delimiter is used in voc. trainer for allowing to export/import multiple Lists in one file.  
 This special delimiter is defined as `TABLE\,//INFO,//START//` followed by `List Name,Column A Name, Column B Name`.
 
-### Example:
+#### Example:
 ```CSV
 TABLE\,//INFO,//START//
 Test Table,English,German
