@@ -1,5 +1,5 @@
 Vocable-Lists can be exported as CSV files.
-For info about multi-list see overview.
+For information about multi-lists see overview.
 ### Options
 * **Export List Meta**: Export List Metadata including Name, Naming of Column A, B  
   This option is required for Export Multiple Lists
