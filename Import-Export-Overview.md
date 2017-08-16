@@ -10,7 +10,7 @@ This special delimiter is defined as `TABLE\,//INFO,//START//` followed by `List
 ```CSV
 TABLE\,//INFO,//START//
 Test Table,German,English
-Stuhl,Chair,Tip
+Stuhl,Chair,My Tipp
 ...
 TABLE\,//INFO,//START//
 Another Table, A, B
