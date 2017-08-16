@@ -3,7 +3,7 @@ Export & Import of lists are possible via [CSV Files](https://en.wikipedia.org/w
 You can create and edit such files manually via any spreadsheet program (for example LibreOffice Calc) via export to CSV.
 
 ### Multi-List format  
-A special delimiter is used in voc. trainer for allowing to export/import multiple Lists in one file.  
+A special delimiter is used in voc. trainer to allow export/import of multiple lists into one file.  
 This special delimiter is defined as `TABLE\,//INFO,//START//` followed by `List Name,Column A Name, Column B Name`.
 
 #### Example:
