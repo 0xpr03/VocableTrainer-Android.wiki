@@ -7,4 +7,4 @@ Please see the available sites on the right.
   * [Export](Import)
   
   
-Please report bugs in an issue.
+Please report bugs under issues.
