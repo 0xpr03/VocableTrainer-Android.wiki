@@ -9,7 +9,7 @@ This special delimiter is defined as `TABLE\,//INFO,//START//` followed by `List
 #### Example:
 ```CSV
 TABLE\,//INFO,//START//
-Test Table,English,German
+Test Table,German,English
 Stuhl,Chair,Tip
 ...
 TABLE\,//INFO,//START//
