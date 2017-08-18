@@ -1,4 +1,4 @@
-Export & Import of lists are possible via UTF8 encoded [CSV Files](https://en.wikipedia.org/wiki/Comma-separated_values).  
+Export & Import of lists are possible via [UTF8](https://en.wikipedia.org/wiki/UTF-8) encoded [CSV Files](https://en.wikipedia.org/wiki/Comma-separated_values).  
 
 You can create and edit such files manually via any spreadsheet program (for example LibreOffice Calc) via export to CSV.
 
