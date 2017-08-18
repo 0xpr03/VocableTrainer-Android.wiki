@@ -1,5 +1,6 @@
 You can import vocable lists from CSV files.  
 For information about multi-lists see [import/export overview](Import-Export-Overview).
+Please note that your file has to be UTF8 encoded.
 
 After you have selected your CSV file it'll be scanned to detect whether it's a multi-list, a list with meta-data (list name, column names) or raw data. Based on this you can select what you want to do (in special cases).
 Please note that for a list to be seen as already existing it's name and column names (& order) have to match.  
