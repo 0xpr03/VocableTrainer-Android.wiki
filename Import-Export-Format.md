@@ -4,6 +4,8 @@ You can create and edit such files manually via any spreadsheet program (for exa
 
 ### Raw Data format
 A plain CSV file of vocable entries in order of `A | B | Tip`. Tip being optional.
+
+#### Example:
 ```CSV
 Stuhl,Chair,My Tip
 Zahl,Number
@@ -30,6 +32,8 @@ B, B, Tip
 
 ### Single-List Format
 The same as multi-list, except there's only one list specified in the CSV data.
+
+#### Example:
 ```CSV
 TABLE\,//INFO,//START//
 Test Table,German,English
