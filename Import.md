@@ -8,7 +8,7 @@ The following options are available when importing, based on the type of CSV fil
    
 * Multi-List: 
    * Replace lists when already existing  
-     Existing lists will be replaced with the entries form you CSV file.
+     Existing lists will be replaced with the list entries from your CSV file.
    * Append to lists when already existing  
      Merge existing lists with the list in your CSV file.
    * Ignore existing lists completely  
