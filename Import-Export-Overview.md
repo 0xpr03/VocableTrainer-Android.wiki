@@ -2,6 +2,15 @@ Export & Import of lists are possible via [UTF8](https://en.wikipedia.org/wiki/U
 
 You can create and edit such files manually via any spreadsheet program (for example LibreOffice Calc) via export to CSV.
 
+### Raw Data format
+A plain CSV file of vocable entries in order of A | B | Tip. While Tip being optional.
+```CSV
+Stuhl,Chair,My Tip
+Zahl,Number
+Hähnchenflügel,buffalo wing,edible
+...
+```
+
 ### Multi-List format  
 A special delimiter is used in voc. trainer to allow export/import of multiple lists into one file.  
 This special delimiter is defined as `TABLE\,//INFO,//START//` followed by `List Name,Column A Name, Column B Name`.
@@ -16,5 +25,14 @@ TABLE\,//INFO,//START//
 Another Table, A, B
 A, A, Tip
 B, B, Tip
+...
+```
+
+### Single-List Format
+The same as multi-list, except there's only one list specified in the CSV data.
+```CSV
+TABLE\,//INFO,//START//
+Test Table,German,English
+Stuhl,Chair,My Tip
 ...
 ```
