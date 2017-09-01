@@ -3,7 +3,7 @@ Export & Import of lists are possible via [UTF8](https://en.wikipedia.org/wiki/U
 You can create and edit such files manually via any spreadsheet program (for example LibreOffice Calc) via export to CSV.
 
 ### Raw Data format
-A plain CSV file of vocable entries in order of A | B | Tip. Tip being optional.
+A plain CSV file of vocable entries in order of `A | B | Tip`. Tip being optional.
 ```CSV
 Stuhl,Chair,My Tip
 Zahl,Number
