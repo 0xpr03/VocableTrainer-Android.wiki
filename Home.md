@@ -1,8 +1,9 @@
 Welcome to the VocableTrainer-Android wiki!
 
-Please see the available sites on the right.
+Please see the available sites on the right.  
+If you have any questions open a ticket or mail me.
 
-* [Training Settings]()
+* [Training Settings](Training-Settings)
 * [Training](Training)
 * [List Editor](List-Editor)
 * [Import/Export format](Import-Export-Format)
