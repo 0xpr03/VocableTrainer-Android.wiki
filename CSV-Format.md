@@ -1,6 +1,6 @@
 The following site documents  
 * [Presets](CSV-Format#presets)
-* [Custom Format](CSV_Format#Custom_Format)
+* [Custom Format](CSV-Format#custom-format)
 
 # Presets
 Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)
@@ -57,4 +57,4 @@ Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation (es
 
 # Custom Format
 This is a preset you can customize for your needs.  
-To do so select the "Custom Format" entry from the top right menu.
+To do so select the `Custom Format` entry from the top right menu.
