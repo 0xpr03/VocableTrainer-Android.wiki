@@ -1,3 +1,7 @@
+**Note**:
+This site only documents a specific way of Vocabletrainer to note down list data.  
+It does not cover different [CSV Formats](CSV_Format)  
+
 Export & Import of lists are possible via [UTF8](https://en.wikipedia.org/wiki/UTF-8) encoded [CSV Files](https://en.wikipedia.org/wiki/Comma-separated_values).  
 
 You can create and edit such files manually via any spreadsheet program (for example LibreOffice Calc) via export to CSV.
