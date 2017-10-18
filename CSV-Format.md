@@ -54,3 +54,7 @@ Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation (es
 * Delimiter: ','
 * Quote: "\""
 * RecordSeparator: '\n'
+
+# Custom Format
+This is a preset you can customize for your needs.  
+To do so select the "Custom Format" entry from the top right menu.
