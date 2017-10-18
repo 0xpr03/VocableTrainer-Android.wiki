@@ -31,22 +31,22 @@ Tab-delimited format.
 
 ### MYSQL
 Default MySQL format used by the SELECT INTO OUTFILE and LOAD DATA INFILE operations.  
-Delimiter: '\t'
-Quote: null
-Record separator: '\n'
-Ignore empty lines: false
-Escape: '\\'
-Null string: "\\N"
+* Delimiter: '\t'
+* Quote: null
+* Record separator: '\n'
+* Ignore empty lines: false
+* Escape: '\\'
+* Null string: "\\N"
 
 ### Informix Unload
 Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation.  
-Delimiter: ','
-Quote: "\""
-Record separator: '\n'
-Escape: '\\'
+* Delimiter: ','
+* Quote: "\""
+* Record separator: '\n'
+* Escape: '\\'
 
 ### Inforix Unload CSV
 Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation (escaping is disabled.)  
-Delimiter: ','
-Quote: "\""
-RecordSeparator: '\n'
+* Delimiter: ','
+* Quote: "\""
+* RecordSeparator: '\n'
