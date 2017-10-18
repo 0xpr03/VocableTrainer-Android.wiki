@@ -1,5 +1,5 @@
 The following site documents  
-* [Presets](CSV_Format#presets)
+* [Presets](CSV-Format#presets)
 * [Custom Format](CSV_Format#Custom_Format)
 
 # Presets
