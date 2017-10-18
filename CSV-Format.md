@@ -1,5 +1,5 @@
 # Presets
-Presets are taken from the [CSV lib]()
+Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)
 The following presets are available:
 
 ### Default
@@ -22,3 +22,31 @@ Format according to [RFC4180](tools.ietf.org/html/rfc4180).
 * Record Separator: "\r\n"  
 * Ignore Empty Lines: false
 
+### TDF
+Tab-delimited format.  
+* Delimiter: '\t'
+* Quote: '"'
+* Record Separator: "\r\n"
+* Ignore surrounding spaces: true
+
+### MYSQL
+Default MySQL format used by the SELECT INTO OUTFILE and LOAD DATA INFILE operations.  
+Delimiter: '\t'
+Quote: null
+Record separator: '\n'
+Ignore empty lines: false
+Escape: '\\'
+Null string: "\\N"
+
+### Informix Unload
+Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation.  
+Delimiter: ','
+Quote: "\""
+Record separator: '\n'
+Escape: '\\'
+
+### Inforix Unload CSV
+Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation (escaping is disabled.)  
+Delimiter: ','
+Quote: "\""
+RecordSeparator: '\n'
