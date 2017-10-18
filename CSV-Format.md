@@ -4,7 +4,8 @@ The following site documents
 
 # Presets
 Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)
-The following presets are available:
+The following is a list of available presets.  
+Settings not mentioned default to false / not set.
 
 ### Default
 Standard comma separated format, as for [RFC4180](tools.ietf.org/html/rfc4180) but allowing empty lines.  
