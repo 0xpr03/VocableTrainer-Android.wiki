@@ -1,3 +1,7 @@
+The following site documents
+[Presets](CSV_Format#Presets)
+[Custom Format](CSV_Format#Custom_Format)
+
 # Presets
 Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)
 The following presets are available:
