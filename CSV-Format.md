@@ -50,7 +50,7 @@ Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation.
 * Record separator: '\n'
 * Escape: '\\'
 
-### Inforix Unload CSV
+### Informix Unload CSV
 Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation (escaping is disabled.)  
 * Delimiter: ','
 * Quote: "\""
