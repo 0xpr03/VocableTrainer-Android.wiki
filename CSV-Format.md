@@ -74,4 +74,10 @@ Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation (es
 
 # Custom Format
 This is a preset you can customize for your needs.  
-To do so select the `Edit Custom Format` entry from the top right menu.
+To do so select the `Edit Custom Format` entry from the top right menu.  
+Please note that the following parameters are not to be equal, if used:  
+quote char & delimiter  
+escape char & delimiter  
+comment char & delimiter  
+quote char & comment char  
+escape char & comment char
