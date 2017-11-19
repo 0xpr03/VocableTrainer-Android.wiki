@@ -1,4 +1,4 @@
-CSV is a comma* separated value format, going like
+[CSV](https://en.wikipedia.org/wiki/Comma-separated_values) is a comma* separated value format, going like
 ```
 a1,b1,c1
 a2,b2,c2
