@@ -1,3 +1,19 @@
+CSV is a comma* separated value format, going like
+```
+a1,b1,c1
+a2,b2,c2
+```
+which can be read as a table like
+```
+________________
+| a1 | b1 | c1 |
+________________
+| a2 | b2 | c2 |
+________________
+```
+
+* the delimiter is changeable, see the following presets
+
 The following site documents  
 * [Presets](CSV-Format#presets)
 * [Custom Format](CSV-Format#custom-format)
