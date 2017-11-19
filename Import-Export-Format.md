@@ -1,6 +1,6 @@
 **Note**:
 This site only documents a specific way of Vocabletrainer to note down list data.  
-It does not cover different [CSV Formats](CSV-Format)  
+It does not cover different [CSV Formats](CSV-Format) which is the data layout that's in use.
 
 Export & Import of lists are possible via [UTF8](https://en.wikipedia.org/wiki/UTF-8) encoded [CSV Files](https://en.wikipedia.org/wiki/Comma-separated_values).  
 
