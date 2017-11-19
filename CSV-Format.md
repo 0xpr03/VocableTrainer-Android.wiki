@@ -12,7 +12,7 @@ ________________
 ________________
 ```
 
-* the delimiter is changeable, see the following presets
+\* the delimiter is changeable, see the following presets
 
 The following site documents  
 * [Presets](CSV-Format#presets)
