@@ -10,5 +10,5 @@ The classic mode allows you to type in the questioned column to the vocable you'
 `Show Solution`: Replaces your input with the correct answer, the current try is not counted as correct any more.
 
 ### Quick Mode
-This mode gives you the possibility to write your solution down external or just in your head and then compare it with the correct answer without having to type it into the app.
+This mode gives you the possibility to write your solution down external or just in your head and then compare it with the correct answer without having to type it into the app.  
 `Resolve`: Shows the correct answer and gives you the option to mark as correct or wrong.
