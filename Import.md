@@ -1,4 +1,4 @@
-You can import vocable lists from CSV files.  
+You can import vocable lists from [CSV files](https://en.wikipedia.org/wiki/Comma-separated_values).  
 See also [import/export format](Import-Export-Format).  
 Please note that your file has to be [UTF8](https://en.wikipedia.org/wiki/UTF-8) encoded.
 
