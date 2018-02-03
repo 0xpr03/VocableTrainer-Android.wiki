@@ -15,7 +15,7 @@ The following options are available when importing, based on the type of CSV fil
    * Append to lists when already existing  
      Merge existing lists with the list in your CSV file.
    * Ignore existing lists completely  
-     All existing lists won't be changed.
+     All existing lists won't be changed, only new lists will be imported.
 * Single-List: 
    * Replace list when already existing.
    * Append data to list when it's already existing.
