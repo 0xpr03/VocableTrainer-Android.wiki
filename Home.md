@@ -1,7 +1,7 @@
 Welcome to the VocableTrainer-Android wiki!
 
-Please see the available sites on the right.  
-If you have any questions open a ticket or mail me.
+If you have any questions open an issue or mail me.  
+This wiki is world-editable, so you can contribute to it.
 
 * [Training Settings](Training-Settings)
 * [Training](Training)
@@ -10,7 +10,6 @@ If you have any questions open a ticket or mail me.
   * [CSV Formats](CSV-Format)
   * [Import](Import)
   * [Export](Export)
-  
-This wiki is world-editable, so everyone can contribute.
+ 
   
 Please report bugs under issues.
