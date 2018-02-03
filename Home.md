@@ -11,6 +11,6 @@ If you have any questions open a ticket or mail me.
   * [Import](Import)
   * [Export](Export)
   
-This wiki is world-editable.
+This wiki is world-editable, so everyone can contribute.
   
 Please report bugs under issues.
