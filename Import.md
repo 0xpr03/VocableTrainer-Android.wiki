@@ -6,7 +6,7 @@ After you have selected your CSV file it'll be scanned to detect whether it's a 
 Please note that name and column names have to match for a list to be recognized as already existing.  
 The following options are available when importing, based on the type of CSV file you have:
    
-* Raw Data:
+* Raw Data (not using the special format, plain data):
    * Create a new list with your CSV data.
    * Append list data to an existing list.
 * Multi-List: 
