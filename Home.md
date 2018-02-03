@@ -9,7 +9,7 @@ If you have any questions open a ticket or mail me.
 * [Import/Export format](Import-Export-Format)
   * [CSV Formats](CSV-Format)
   * [Import](Import)
-  * [Export](Import)
+  * [Export](Export)
   
 This wiki is world-editable.
   
