@@ -19,7 +19,7 @@ The following site documents
 * [Custom Format](CSV-Format#custom-format)
 
 # Presets
-Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)
+Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)  
 The following is a list of available presets.  
 Settings not mentioned are false / not set.
 
