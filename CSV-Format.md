@@ -22,12 +22,13 @@ The following site documents
 Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)  
 The following is a list of available presets.  
 Settings not mentioned are false / not set.
+`','` means `,` literally , "asd" is literally `asd`
 
 ### Default
 Standard comma separated format, as for [RFC4180](tools.ietf.org/html/rfc4180) but allowing empty lines.  
-* Delimiter: ','  
-* Quote: '"'  
-* Record Separator: "\r\n"  
+* Delimiter: `,`  
+* Quote: `"`  
+* Record Separator: `\r\n`  
 * Ignore Empty Lines: true
 
 ### Excel
@@ -38,39 +39,39 @@ Excel file format (using a comma as the value delimiter).
 
 ### RFC4180
 Format according to [RFC4180](tools.ietf.org/html/rfc4180).
-* Delimiter: ','  
-* Quote: '"'  
-* Record Separator: "\r\n"  
+* Delimiter: `,`  
+* Quote: `"`  
+* Record Separator: `\r\n`  
 * Ignore Empty Lines: false
 
 ### TDF
 Tab-delimited format.  
-* Delimiter: '\t'
-* Quote: '"'
-* Record Separator: "\r\n"
+* Delimiter: `\t`
+* Quote: `"`
+* Record Separator: `\r\n`
 * Ignore surrounding spaces: true
 
 ### MYSQL
 Default MySQL format used by the SELECT INTO OUTFILE and LOAD DATA INFILE operations.  
-* Delimiter: '\t'
-* Quote: null
-* Record separator: '\n'
+* Delimiter: `\t`
+* Quote: none
+* Record separator: `\n`
 * Ignore empty lines: false
-* Escape: '\\'
-* Null string: "\\N"
+* Escape: `\`
+* Null string: `\n`
 
 ### Informix Unload
 Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation.  
-* Delimiter: ','
-* Quote: "\""
-* Record separator: '\n'
-* Escape: '\\'
+* Delimiter: `,`
+* Quote: `"`
+* Record separator: `\n`
+* Escape: `\`
 
 ### Informix Unload CSV
 Default Informix CSV UNLOAD format used by the UNLOAD TO file_name operation (escaping is disabled.)  
-* Delimiter: ','
-* Quote: "\""
-* RecordSeparator: '\n'
+* Delimiter: `,`
+* Quote: `"`
+* RecordSeparator: `\n`
 
 # Custom Format
 This is a preset you can customize for your needs.  
