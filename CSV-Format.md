@@ -22,7 +22,8 @@ The following site documents
 Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)  
 The following is a list of available presets.  
 Settings not mentioned are false / not set.
-`','` means `,` literally , "asd" is literally `asd`
+`\n` is a newline `\r` is carriage return  
+(`\r\n` is a specific representation of a newline)
 
 ### Default
 Standard comma separated format, as for [RFC4180](tools.ietf.org/html/rfc4180) but allowing empty lines.  
