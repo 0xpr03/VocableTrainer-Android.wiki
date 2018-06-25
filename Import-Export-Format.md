@@ -20,7 +20,7 @@ run,fahren/laufen/rennen/arbeiten,using your legs,"ran, run"
 drive,fahren,mit dem auto,"drove, driven"
 ```
 On import:  
-![calc view](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/calc_format.png)  
+![calc view](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_import.png)  
 In Editor (Test Table 2)  
 ![calc view](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_editor.png)
 
