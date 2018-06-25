@@ -21,7 +21,7 @@ The following options are available when importing, based on the type of CSV fil
    * Append data to list when it's already existing.
    * Create a new list, regardless whether it's already existing or not.
 
-## Full example
+## Full example - Multilist - Multimeaning
 ![calc view](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/calc_format.png)  
 Exported as CSV [File](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full.csv):
 ```text
