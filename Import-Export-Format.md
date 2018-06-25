@@ -6,24 +6,6 @@ Export & Import of lists are possible via [UTF8](https://en.wikipedia.org/wiki/U
 
 You can create and edit such files manually via any spreadsheet program (for example LibreOffice Calc) via export to CSV.
 
-
-## Full example
-![calc view](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/calc_format.png)  
-Exported as CSV [File](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full.csv):
-```text
-TABLE\,//INFO,//START//,
-Test Table 1,German,English,
-Stuhl,Chair,something to sit on,
-TABLE\,//INFO,//START//,
-Test Table 2,German,English,
-run,fahren/laufen/rennen/arbeiten,using your legs,"ran, run"
-drive,fahren,mit dem auto,"drove, driven"
-```
-On import:  
-![import of csv](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_import.png)  
-In Editor (Test Table 2)  
-![test table 2 in editor](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_editor.png)
-
 ## Multi/Single list notation
 
 ### Raw Data format
