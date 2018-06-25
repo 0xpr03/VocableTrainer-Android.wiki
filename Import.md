@@ -20,3 +20,20 @@ The following options are available when importing, based on the type of CSV fil
    * Replace list when already existing.
    * Append data to list when it's already existing.
    * Create a new list, regardless whether it's already existing or not.
+
+## Full example
+![calc view](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/calc_format.png)  
+Exported as CSV [File](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full.csv):
+```text
+TABLE\,//INFO,//START//,
+Test Table 1,German,English,
+Stuhl,Chair,something to sit on,
+TABLE\,//INFO,//START//,
+Test Table 2,German,English,
+run,fahren/laufen/rennen/arbeiten,using your legs,"ran, run"
+drive,fahren,mit dem auto,"drove, driven"
+```
+On import:  
+![import of csv](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_import.png)  
+In Editor (Test Table 2)  
+![test table 2 in editor](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_editor.png)
