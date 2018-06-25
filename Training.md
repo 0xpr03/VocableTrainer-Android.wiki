@@ -2,12 +2,23 @@ The training view is for the core functionality of this app: Training over the v
   
 Vocables you've failed to solve are not counted as passed & are repeated at random.
   
-`Questionmark-Icon`: Show hint, disabled if you disabled hints for this session.  
+![classic mode](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/training_cm.png)
+
+1. Vocable questioned, column name down below
+2. Anwer field, column name below
+3. Verify input & move to next vocable
+4. Show solution, vocable not counted as solved this time
+5. Display Hint, on correct solution additionals are displayed here.
+6. Select training mode
+
 
 The following modes can be selected:
 ### Classic mode
 The classic mode allows you to type in the questioned column to the vocable you're presented.  
 `Show Solution`: Replaces your input with the correct answer, the current try is not counted as correct any more.
+
+### Classic Multimeaning Mode
+Same as classic mode, except you have to provide all meanings for each vocable, instead of one.
 
 ### Quick Mode
 This mode gives you the possibility to write your solution down external or just in your head and then compare it with the correct answer without having to type it into the app.  
