@@ -6,6 +6,8 @@ Export & Import of lists are possible via [UTF8](https://en.wikipedia.org/wiki/U
 
 You can create and edit such files manually via any spreadsheet program (for example LibreOffice Calc) via export to CSV.
 
+## Multi/Single list notation
+
 ### Raw Data format
 A plain CSV file of vocable entries in order of `A | B | Tip`. Tip being optional.
 
@@ -44,3 +46,10 @@ Test Table,German,English
 Stuhl,Chair,My Tip
 ...
 ```
+
+## N:N Vocable notation
+VTA supports N:N vocable, one vocable, multiple meanings.
+
+## Full example
+A full example is the following
+
