@@ -22,18 +22,18 @@ The following options are available when importing, based on the type of CSV fil
    * Create a new list, regardless whether it's already existing or not.
 
 ## Full example - Multilist - Multimeaning
-![calc view](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/calc_format.png)  
-Exported as CSV [File](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full.csv):
+![spreadsheet view](https://github.com/0xpr03/VocableTrainer-Android/blob/master/docs/spreadsheet.png)  
+Exported as CSV [File](https://github.com/0xpr03/VocableTrainer-Android/blob/master/live-tests/example_full.csv):
 ```text
 TABLE\,//INFO,//START//,
-Test Table 1,German,English,
-Stuhl,Chair,something to sit on,
+Test Table 1,English,German,
+Chair,Stuhl,something to sit on,
 TABLE\,//INFO,//START//,
-Test Table 2,German,English,
+Test Table 2,English,German,
 run,fahren/laufen/rennen/arbeiten,using your legs,"ran, run"
 drive,fahren,mit dem auto,"drove, driven"
 ```
 On import:  
-![import of csv](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_import.png)  
+<img title="import of csv" src="https://github.com/0xpr03/VocableTrainer-Android/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Import.png" align="left" width="350" >
 In Editor (Test Table 2)  
-![test table 2 in editor](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/example_full_editor.png)
+<img title="test table 2 in editor" src="https://github.com/0xpr03/VocableTrainer-Android/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Editor_Dialog.png" align="left" width="350" >
