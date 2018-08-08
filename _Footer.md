@@ -1,2 +1,2 @@
-This Wiki is **world editable** (github account required).
+This **Wiki** is world **editable** (github account required).
 Feel free to contribute & correct.
