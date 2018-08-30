@@ -8,4 +8,4 @@ Training configuration view:
 5. Column to ask during training
 6. Check input case sensitive
 7. Ignore surrounding spaces of your input
-8. Automatically display Additionals when existing for a certain amount of time
+8. Automatically display existing Additionals for a certain amount of time on correct solution
