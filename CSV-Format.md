@@ -15,8 +15,14 @@ ________________
 \* the delimiter is changeable, see the following presets
 
 The following site documents  
+* [Limitations](CSV-Format#limiations)
 * [Presets](CSV-Format#presets)
 * [Custom Format](CSV-Format#custom-format)
+
+# Limitations
+The record separator has to be one of `\r` `\n` `\r\n` for imports.  
+Other separators [aren't supported](https://github.com/0xpr03/VocableTrainer-Android/blob/479df7947863d204d8d35ef6a7fd508fc27175da/app/src/main/java/org/apache/commons/csv/CSVFormat.java#L1651-L1654).  
+Custom formats currently use `\r\n` as record separators.
 
 # Presets
 Presets are taken from the [CSV lib](https://github.com/0xpr03/VocableTrainer-Android/blob/master/app/src/main/java/org/apache/commons/csv/CSVFormat.java)  
