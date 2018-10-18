@@ -35,6 +35,9 @@ drive,fahren,mit dem auto,"drove, driven"
 ```
 On import:  
 <img title="import of csv" src="https://github.com/0xpr03/VocableTrainer-Android/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Import.png" width="350" >  
+
+Preview after file selection & default CSV Format:  
+<img title="import of csv" src="https://github.com/0xpr03/VocableTrainer-Android/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Import_Preview.png" width="350" >  
   
 In Editor (Test Table 2)  
 <img title="test table 2 in editor" src="https://github.com/0xpr03/VocableTrainer-Android/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Editor_Dialog.png" width="350" >
