@@ -10,6 +10,5 @@ This wiki is world-editable, so you can contribute to it.
   * [CSV Formats](CSV-Format)
   * [Import](Import)
   * [Export](Export)
-* [Crash on pre 0.6 lists during training](Crash-on-Training-with-pre-0.6-Lists)
   
 Please report bugs under issues.
