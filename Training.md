@@ -5,7 +5,7 @@ Vocables you've failed to solve are not counted as passed & are repeated at rand
 ![classic mode](https://github.com/0xpr03/VocableTrainer-Android/blob/docs/docs/training_cm.png)
 
 1. Vocable questioned, column name down below
-2. Anwer field, column name below
+2. Answer field, column name below
 3. Verify input & move to next vocable
 4. Show solution, vocable not counted as solved this time
 5. Display Hint, on correct solution additionals are displayed here.
