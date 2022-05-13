@@ -57,12 +57,12 @@ See options in the custom format dialog.
 #### Example:
 For `locker,lose | loose,casual | My Tip`  
 ([Multi list format](multi-list-format))
-```
+```CSV
 TABLE\,//INFO,//START//
 Test N:N Table,German,English
 locker/lose,loose/casual,My Tip
 ...
-```
+```CSV
 (Or as [raw data format](#raw-data-format))
 ```
 locker/lose,loose/casual,My Tip
