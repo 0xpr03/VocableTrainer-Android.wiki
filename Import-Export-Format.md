@@ -62,3 +62,8 @@ Test N:N Table,German,English
 locker/lose,loose/casual,My Tip
 ...
 ```
+Or as [raw data format](#raw-data-format)
+```
+locker/lose,loose/casual,My Tip
+...
+```
