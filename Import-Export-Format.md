@@ -54,6 +54,7 @@ VTA supports N:N vocable, one vocable, multiple meanings.
 Per default `/` is the delimiter for meanings and `\` the escape char.  
 See options in the custom format dialog.
 
+#### Example:
 ```
 TABLE\,//INFO,//START//
 Test Table,German,English
