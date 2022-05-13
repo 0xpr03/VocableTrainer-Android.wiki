@@ -8,6 +8,8 @@ You can create and edit such files manually via any spreadsheet program (for exa
 
 ## Multi/Single list notation
 
+See also the [import example](https://github.com/0xpr03/VocableTrainer-Android/wiki/Import#full-example---multilist---multimeaning).
+
 ### Raw Data format
 A plain CSV file of vocable entries in order of `A | B | Tip`. Tip being optional.
 
@@ -51,3 +53,10 @@ Stuhl,Chair,My Tip
 VTA supports N:N vocable, one vocable, multiple meanings.  
 Per default `/` is the delimiter for meanings and `\` the escape char.  
 See options in the custom format dialog.
+
+```
+TABLE\,//INFO,//START//
+Test Table,German,English
+locker/lose,loose/casual,My Tip
+...
+```
