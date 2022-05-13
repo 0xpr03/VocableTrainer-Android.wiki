@@ -62,9 +62,9 @@ TABLE\,//INFO,//START//
 Test N:N Table,German,English
 locker/lose,loose/casual,My Tip
 ...
-```CSV
-(Or as [raw data format](#raw-data-format))
 ```
+(Or as [raw data format](#raw-data-format))
+```CSV
 locker/lose,loose/casual,My Tip
 ...
 ```
