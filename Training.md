@@ -14,12 +14,12 @@ Entries you've failed to solve are not counted as passed & are repeated at rando
 
 The following modes can be selected via 6:
 ### Classic mode
-The classic mode allows you to type in the questioned column to the entry you're presented.  
+The classic mode allows you to type in _one_ meaning for the questioned column to the entry you're presented.  
 `Show Solution`: Replaces your input with the correct answer, the current try is not counted as correct any more.
 
 ### Classic Multimeaning Mode
-Same as classic mode, except you have to provide all meanings for each entry, instead of one.
+Same as classic mode, except you have to provide all meanings for each entry, instead of just one.
 
 ### Quick Mode
-This mode gives you the possibility to write your solution down external or just in your head and then compare it with the correct answer without having to type it into the app.  
+This mode gives you the possibility to write your solution down externally, or just in your head, and then compare it with the correct answer without having to type it into the app.  
 `Resolve`: Shows the correct answer and gives you the option to mark it as correct or wrong.
