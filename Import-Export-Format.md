@@ -55,7 +55,7 @@ Per default `/` is the delimiter for meanings and `\` the escape char.
 See options in the custom format dialog.
 
 #### Example:
-For locker,lose | loose,casual | My Tip
+For `locker,lose | loose,casual | My Tip`
 ```
 TABLE\,//INFO,//START//
 Test N:N Table,German,English
