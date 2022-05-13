@@ -22,8 +22,8 @@ Hähnchenflügel,buffalo wing,edible
 ```
 
 ### Multi-List format  
-A special delimiter is used in voc. trainer to allow export/import of multiple lists into one file.  
-This special delimiter is defined as `TABLE\,//INFO,//START//` followed by `List Name,Column A Name, Column B Name`.
+A special delimiter line is used in VTA to allow export/import of multiple lists in one CSV file.  
+This special line is defined as `TABLE\,//INFO,//START//` followed by the table meta data in order `List Name,Column A Name, Column B Name`.
 
 #### Example:
 ```CSV
@@ -32,9 +32,9 @@ Test Table,German,English
 Stuhl,Chair,My Tip
 ...
 TABLE\,//INFO,//START//
-Another Table, A, B
-A, A, Tip
-B, B, Tip
+Another Table, Col A, Col B
+A1, B1, Tip1
+A2, B2, Tip2
 ...
 ```
 
@@ -50,14 +50,15 @@ Stuhl,Chair,My Tip
 ```
 
 ## N:N Vocable notation
-VTA supports N:N vocable, one vocable, multiple meanings.  
+VTA supports N:N entries, one entry, multiple meanings / definitions, possibly on both columns (A,B).  
 Per default `/` is the delimiter for meanings and `\` the escape char.  
 See options in the custom format dialog.
 
 #### Example:
+For locker,lose | loose,casual | My Tip
 ```
 TABLE\,//INFO,//START//
-Test Table,German,English
+Test N:N Table,German,English
 locker/lose,loose/casual,My Tip
 ...
 ```
