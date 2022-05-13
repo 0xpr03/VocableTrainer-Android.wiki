@@ -55,15 +55,15 @@ Per default `/` is the delimiter for meanings and `\` the escape char.
 See options in the custom format dialog.
 
 #### Example:
-For `locker,lose | loose,casual | My Tip`
-[Multi list format](multi-list-format)
+For `locker,lose | loose,casual | My Tip`  
+([Multi list format](multi-list-format))
 ```
 TABLE\,//INFO,//START//
 Test N:N Table,German,English
 locker/lose,loose/casual,My Tip
 ...
 ```
-Or as [raw data format](#raw-data-format)
+(Or as [raw data format](#raw-data-format))
 ```
 locker/lose,loose/casual,My Tip
 ...
