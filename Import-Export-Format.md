@@ -56,6 +56,7 @@ See options in the custom format dialog.
 
 #### Example:
 For `locker,lose | loose,casual | My Tip`
+[Multi list format](multi-list-format)
 ```
 TABLE\,//INFO,//START//
 Test N:N Table,German,English
