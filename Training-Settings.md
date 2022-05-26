@@ -9,3 +9,4 @@ Training configuration view:
 6. Check entered answer case sensitive
 7. Ignore surrounding spaces of your input
 8. Automatically display existing Additionals for a certain amount of time on correct solution
+9. Start training session with shown settings
