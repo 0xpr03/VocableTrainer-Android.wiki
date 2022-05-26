@@ -4,7 +4,7 @@ Training configuration view:
 1. List selector
 2. Settings Dialog (shown above)
 3. Allow displaying hints during training
-4. Amount of times a vocable has to be answered correctly
+4. Amount of times an entry has to be answered correctly
 5. Column to ask during training (the other is shown)
 6. Check entered answer case sensitive
 7. Ignore surrounding spaces of your input
